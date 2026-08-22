@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suraj Adhikary — Advanced Data Analyst Portfolio</title>
+  <meta name="description"
+    content="Suraj Adhikary — B.Tech CSE & Data Science student. Advanced portfolio with 3D effects, dark mode, dynamic content management.">
+  <meta name="author" content="Suraj Adhikary">
+  <link rel="canonical" href="https://surajadhikary.me">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Suraj Adhikary — Advanced Data Analyst Portfolio">
+  <meta property="og:description" content="Dynamic portfolio with 3D effects, dark mode, and admin dashboard.">
+  <meta property="og:url" content="https://surajadhikary.me">
+  <meta property="og:image" content="https://surajadhikary.me/assets/suraj-profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suraj Adhikary — Data Analyst Portfolio">
+  <meta name="twitter:description" content="Advanced portfolio with 3D animations.">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FFD93D'/><text x='50' y='68' font-size='50' font-weight='bold' text-anchor='middle' font-family='Arial'>SA</text></svg>">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Suraj Adhikary",
+  "url": "https://surajadhikary.me",
+  "email": "mailto:surajadhikary880@gmail.com",
+  "telephone": "+919348676697",
+  "jobTitle": "Aspiring Data Analyst",
+  "image": "https://surajadhikary.me/assets/suraj-profile.jpg",
+  "sameAs": [
+    "https://github.com/codewithsuraj33-sketch",
+    "https://linkedin.com/in/suraj-adhikary-b09230396",
+    "https://instagram.com/suraj.analytics",
+    "https://youtube.com/@suraj.analytics"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bhubaneswar",
+    "addressRegion": "Odisha",
+    "addressCountry": "IN"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Bhubaneswar Engineering College (BEC), Khordha, Odisha"
+  }
+}
+</script>
+</head>
+
+<body>
+
+<!-- 3D REAL WORLD GLOBE + REAL FIRE DROP BLAST PRELOADER -->
+<div class="page-loader" id="pageLoader">
+  <!-- Realistic Fire & Blast Physics Canvas -->
+  <canvas id="loaderCanvas" class="loader-canvas"></canvas>
+
+  <!-- 3D Realistic World Globe -->
+  <div class="globe-wrap" id="globeWrap">
+    <div class="globe-sphere" id="globeSphere">
+      <!-- Rotating Earth Map Grid & Continents Layer -->
+      <div class="globe-map"></div>
+      <div class="globe-atmosphere"></div>
+      <div class="globe-equator"></div>
+      <div class="globe-meridian"></div>
+      <!-- Center Monogram -->
+      <div class="globe-core">
+        <span>SA</span>
+      </div>
+    </div>
+    <div class="globe-shadow" id="globeShadow"></div>
+  </div>
+</div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" class="logo" aria-label="Suraj Adhikary home">SURAJ ADHIKARY</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#internships" class="nav-link">Experience</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#notes" class="nav-link">Notes</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Dark Mode">🌙</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-content reveal">
+        <span class="tag-badge">📊 Data Analyst Aspirant</span>
+        <h1 class="hero-title">Turning <span class="hl-yellow">raw data</span> into real business <span
+            class="hl-pink">decisions.</span></h1>
+        <p class="hero-sub">B.Tech CSE & Data Science student building a public, proof-backed analytics portfolio.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-pink">View Projects →</a>
+          <a href="assets/Suraj_Adhikary_Resume.pdf" class="btn btn-outline" id="resumeBtn"
+            download="Suraj_Adhikary_Resume.pdf">Download Resume</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="profile-frame" id="profileFrame">
+          <img src="assets/suraj-profile.jpg" alt="Suraj Adhikary profile photo" id="profileImg">
+          <div class="profile-fallback" id="profileFallback" aria-hidden="true">SA</div>
+        </div>
+        <div class="floating-object float-1">📈 Excel</div>
+        <div class="floating-object float-2">🐍 Python</div>
+        <div class="floating-object float-3">⚡ Power BI</div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>EXCEL ✦ SQL ✦ PYTHON ✦ POWER BI ✦ PANDAS ✦ DATA CLEANING ✦ DASHBOARDS ✦ EXCEL ✦
+          SQL ✦ PYTHON ✦ POWER BI ✦ PANDAS ✦ DATA CLEANING ✦ DASHBOARDS ✦</span></div>
+    </div>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section class="section" id="about">
+      <h2 class="section-title purple reveal">👋 About Me</h2>
+      <div class="about-grid">
+        <div class="about-card reveal" id="bioCard">
+          <p>Loading...</p>
+        </div>
+        <div class="about-facts reveal" id="bioFacts">
+          <div class="fact"><span class="fact-key">🎓 College</span><span>BEC, Khordha, Odisha</span></div>
+          <div class="fact"><span class="fact-key">📍Location</span><span>Bhubaneswar, Odisha</span></div>
+          <div class="fact"><span class="fact-key">🏠 Home</span><span>Malkangiri, Odisha</span></div>
+          <div class="fact"><span class="fact-key">📊 Result</span><span>Class X: 82% · Class XII: 82%</span></div>
+          <div class="fact"><span class="fact-key">🗣️ Languages</span><span>English · Hindi · Odia · Bengali</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. INTERNSHIPS & EXPERIENCE SECTION (JSON se load hoga) -->
+    <section class="section" id="internships">
+      <h2 class="section-title blue reveal">💼 Internships & Experience</h2>
+      <div class="internships-timeline" id="internshipsContainer"></div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION (JSON se load hoga) -->
+    <section class="section" id="skills">
+      <h2 class="section-title green reveal">⚡ Technical Skills</h2>
+      <div class="skills-grid" id="skillsContainer"></div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS SECTION (JSON se load hoga) -->
+    <section class="section" id="projects">
+      <h2 class="section-title orange reveal">🚀 Featured Projects</h2>
+      <div class="projects-grid" id="projectsContainer"></div>
+    </section>
+
+    <!-- 5.5 NOTES / LEARNING RESOURCES SECTION (JSON se load hoga) -->
+    <section class="section" id="notes">
+      <h2 class="section-title yellow reveal">📚 My Notes</h2>
+      <p class="notes-intro reveal">Handwritten concepts, redesigned notes, roadmaps and learning resources.</p>
+      <div class="notes-grid" id="notesContainer"></div>
+    </section>
+
+    <!-- 6. EDUCATION & ACADEMICS SECTION -->
+    <section class="section" id="education">
+      <h2 class="section-title blue reveal">🎓 Education & Academics</h2>
+      <div class="about-grid" style="grid-template-columns: 1.4fr 1fr; gap: 2.5rem;">
+
+        <!-- LEFT: Education Details -->
+        <div class="about-card reveal">
+          <h3 style="margin-bottom:1rem;color:var(--blue);">🎓 B.Tech Computer Science & Data Science</h3>
+          <p><strong>Bhubaneswar Engineering College (BEC), Khordha</strong><br>
+            2025–2029<br>
+            <strong
+              style="background:var(--yellow);color:#000;padding:.1rem .3rem;display:inline-block;margin-top:.4rem;">Current
+              CGPA: 8.14/10</strong>
+          </p>
+
+          <h3 style="margin:1.8rem 0 .8rem;color:var(--blue);font-size:1.05rem;">🏫 Class XII (+2 Science)</h3>
+          <p><strong>Satyanarayan Academy of Science & Commerce, Malkangiri</strong><br>
+            CHSE, Odisha Board</p>
+
+          <h3 style="margin:1.8rem 0 .8rem;color:var(--blue);font-size:1.05rem;">🏫 Class X (Matriculation)</h3>
+          <p><strong>Jagannath Pally High School, M.V.7, Malkangiri</strong><br>
+            BSE, Odisha Board</p>
+
+          <p style="margin-top:1.5rem;font-size:.95rem;color:var(--text-light);">Strong foundation in Data Science,
+            Mathematics, and Computer Science fundamentals. Actively pursuing certifications and building hands-on
+            project experience.</p>
+        </div>
+
+        <!-- RIGHT: Board Results Cards (X & XII) -->
+        <div style="display:flex;flex-direction:column;gap:.9rem;">
+          <h3 style="color:var(--blue);font-size:1.1rem;margin-bottom:.5rem;">Board Results</h3>
+          <div class="result-card reveal">
+            <div class="result-semester">Class XII (CHSE)</div>
+            <div class="result-detail"><span>Percentage:</span><strong>82%</strong></div>
+            <a href="assets/certificates/12thcertificate.pdf" target="_blank" rel="noopener" class="result-download">📥
+              View Marksheet</a>
+          </div>
+          <div class="result-card reveal">
+            <div class="result-semester">Class X (BSE)</div>
+            <div class="result-detail"><span>Percentage:</span><strong>82%</strong></div>
+            <a href="assets/certificates/10thCertificate.pdf" target="_blank" rel="noopener" class="result-download">📥
+              View Marksheet</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- BOTTOM: Semester Results Grid (JSON se dynamic) -->
+      <h3 style="margin:2.5rem 0 1rem;font-size:1.2rem;">📊 Semester-wise Results</h3>
+      <div class="results-grid" id="resultsContainer"></div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS & ACHIEVEMENTS SECTION (JSON se load hoga) -->
+    <section class="section" id="achievements">
+      <h2 class="section-title pink reveal">🏆 Certifications & Achievements</h2>
+      <div class="achievement-grid">
+        <div class="achievement-panel reveal">
+          <div class="panel-title">🏅 Certifications</div>
+          <ul class="panel-list" id="certificationsPanel"></ul>
+        </div>
+        <div class="achievement-panel reveal">
+          <div class="panel-title">🎖️ Achievements</div>
+          <ul class="panel-list" id="achievementsPanel"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SOCIAL SECTION -->
+    <section class="section" id="social">
+      <h2 class="section-title yellow reveal">🌐 Follow the Journey</h2>
+      <div class="social-grid">
+        <a class="social-card reveal" href="https://github.com/codewithsuraj33-sketch" target="_blank" rel="noopener">
+          <span class="social-icon">⌨️</span><strong>GitHub</strong><span>codewithsuraj33-sketch</span>
+        </a>
+        <a class="social-card reveal" href="https://linkedin.com/in/suraj-adhikary-b09230396" target="_blank"
+          rel="noopener">
+          <span class="social-icon">💼</span><strong>LinkedIn</strong><span>Suraj Adhikary</span>
+        </a>
+        <a class="social-card reveal" href="https://instagram.com/suraj.analytics" target="_blank" rel="noopener">
+          <span class="social-icon">📸</span><strong>Instagram</strong><span>@suraj.analytics</span>
+        </a>
+        <a class="social-card reveal" href="https://youtube.com/@suraj.analytics" target="_blank" rel="noopener">
+          <span class="social-icon">▶️</span><strong>YouTube</strong><span>@suraj.analytics</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 9. CONTACT SECTION -->
+    <section class="section" id="contact">
+      <div class="contact-box reveal">
+        <h2>Let's work with data together. 📊</h2>
+        <p>Open to Data Analyst internships and collaborative projects. Bhubaneswar, Odisha, India.</p>
+        <div class="contact-btns">
+          <a href="mailto:surajadhikary880@gmail.com" class="btn btn-pink">✉️ Email Me</a>
+          <a href="tel:+919348676697" class="btn btn-blue">📞 Call Me</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>© <span id="year"></span> <strong>Suraj Adhikary</strong> · Turning data into decisions 📊- @suraj.analytics
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,287 @@
+{
+  "_comment_profile": "=== PERSONAL INFO — Hero section, About Me, Contact section mein use hota hai ===",
+  "profile": {
+    "name": "Suraj Adhikary",
+    "title": "Aspiring Data Analyst",
+    "tagline": "Turning raw data into real business decisions.",
+    "bio": "B.Tech CSE & Data Science student building a public, proof-backed analytics portfolio.",
+    "fullBio": "Hi, I'm <strong>Suraj Adhikary</strong> from Malkangiri, Odisha — currently in Bhubaneswar pursuing <strong>B.Tech in Computer Science & Data Science (2025–2029)</strong> at Bhubaneswar Engineering College (BEC), Khordha.\nI build <strong>verifiable, self-driven data projects</strong> — interactive Excel dashboards, data cleaning pipelines and business-insight reports. My goal: turn raw data into practical business decisions through <strong>Excel, SQL, Python and Power BI</strong>.\nI share my analytics learning journey publicly on <strong>@suraj.analytics</strong> (Instagram & YouTube).",
+    "email": "surajadhikary880@gmail.com",
+    "phone": "+919348676697",
+    "location": "Bhubaneswar, Odisha",
+    "hometown": "Malkangiri, Odisha",
+    "college": "Bhubaneswar Engineering College (BEC), Khordha",
+    "degree": "B.Tech CSE & Data Science (2025-2029)",
+    "cgpa": 8.14,
+    "classXII": "82% — Odisha Board",
+    "profileImage": "assets/suraj-profile.jpg",
+    "resumeFile": "assets/Suraj_Adhikary_Resume.pdf",
+    "currentlyLearning": "Pandas & Power BI",
+    "footerTagline": "Built with ❤️, data & late-night coffee ☕",
+    "heroTypingTexts": [
+      "Turning raw data into real business decisions.",
+      "Building dashboards that tell stories.",
+      "Data cleaning, analysis & visualization.",
+      "Excel × SQL × Python × Power BI."
+    ],
+    "resumeHighlights": [
+      "B.Tech CSE & Data Science — CGPA 8.14",
+      "5+ Data Analytics Projects Completed",
+      "iStudio Data Analytics Intern (Selected)",
+      "Excel, SQL, Python, Power BI"
+    ]
+  },
+  "_comment_stats": "=== HERO SECTION — 3 counter boxes (CGPA, Projects, Certifications) ===",
+  "stats": [
+    {
+      "label": "CGPA",
+      "value": 8.14,
+      "decimal": true
+    },
+    {
+      "label": "Projects",
+      "value": 5,
+      "decimal": false
+    },
+    {
+      "label": "Certifications",
+      "value": 5,
+      "decimal": false
+    }
+  ],
+  "_comment_skills": "=== TECHNICAL SKILLS SECTION — level: Adv/Int/Lrn only (mapped in JS to full names) ===",
+  "skills": [
+    {
+      "id": 1,
+      "name": "Advanced Excel",
+      "level": "Adv",
+      "rating": 5,
+      "description": "Pivot Tables & Charts, Slicers, VLOOKUP, XLOOKUP, INDEX-MATCH, SUMIF/S, COUNTIF/S, TEXTJOIN, Data Validation"
+    },
+    {
+      "id": 2,
+      "name": "SQL",
+      "level": "Int",
+      "rating": 3,
+      "description": "SELECT, JOIN, GROUP BY, subqueries, aggregations"
+    },
+    {
+      "id": 3,
+      "name": "Python + NumPy",
+      "level": "Int",
+      "rating": 3,
+      "description": "Loops, functions, arrays, data analysis basics"
+    },
+    {
+      "id": 4,
+      "name": "Pandas",
+      "level": "Lrn",
+      "rating": 2,
+      "description": "DataFrames, data cleaning, groupby operations"
+    },
+    {
+      "id": 5,
+      "name": "Power BI",
+      "level": "Lrn",
+      "rating": 2,
+      "description": "Dashboards, reports, DAX basics"
+    },
+    {
+      "id": 6,
+      "name": "HTML + CSS",
+      "level": "Int",
+      "rating": 3,
+      "description": "Semantic HTML, responsive layouts"
+    }
+  ],
+  "_comment_projects": "=== FEATURED PROJECTS SECTION — flip cards, 'link' should be Drive/GitHub URL ===",
+  "projects": [
+    {
+      "id": 1,
+      "title": "Vrinda Store Sales Dashboard",
+      "emoji": "🛍️",
+      "description": "Interactive Excel KPI dashboard with month, channel & category slicers. Maharashtra revenue ₹2.99M · Women placed 64% of orders · 92% delivery success rate.",
+      "tech": [
+        "Excel",
+        "Pivot Tables",
+        "Slicers"
+      ],
+      "link": "https://drive.google.com/file/d/1-tIv6x1Kuv8tG5KOuC2dbmHqkGMWIR2f/view"
+    },
+    {
+      "id": 2,
+      "title": "Swiggy Orders Data Cleaning",
+      "emoji": "🍔",
+      "description": "Cleaned 130+ raw order records with inconsistent merged fields, missing delimiters and case mismatches. Used TEXTJOIN for analysis-ready output.",
+      "tech": [
+        "Excel",
+        "Data Cleaning",
+        "TEXTJOIN"
+      ],
+      "link": "https://drive.google.com/file/d/1L_lJeTexj_gFOZ61ClPJY2mncHAHh0r2/view"
+    },
+    {
+      "id": 3,
+      "title": "Product Sales Revenue Analysis",
+      "emoji": "📦",
+      "description": "XLOOKUP with MAX/MIN to find best & worst sellers. SUMIF category revenue: Electronics ₹4.39L · Clothing ₹72.5K · Accessories ₹86.4K.",
+      "tech": [
+        "Excel",
+        "XLOOKUP",
+        "SUMIF"
+      ],
+      "link": "https://drive.google.com/file/d/1Z1q7QmPFdME5vQl-4TnoA1ByqI6AKDB2/view"
+    },
+    {
+      "id": 4,
+      "title": "AgroVision AI",
+      "emoji": "🌾",
+      "description": "Python/Flask AI crop-disease detection system using uploaded images, with weather and soil dashboards for farmers.",
+      "tech": [
+        "Python",
+        "Flask",
+        "AI/ML"
+      ],
+      "link": "https://github.com/codewithsuraj33-sketch"
+    },
+    {
+      "id": 5,
+      "title": "BharatYatra",
+      "emoji": "🗺️",
+      "description": "India tourism website built and presented in an inter-college hackathon. Responsive design with destination guides.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "Web Design"
+      ],
+      "link": "https://github.com/codewithsuraj33-sketch"
+    }
+  ],
+  "_comment_certificateFiles": "=== ABOUT TAB 'Certificates' — PDF cards with download button. File paths must match assets/certificates/ exactly (case-sensitive!) ===",
+  "certificateFiles": [
+    {
+      "id": 1,
+      "name": "AI Tools Workshop Certificate",
+      "issuer": "B10X",
+      "date": "2026",
+      "file": "assets/certificates/AI Tools Workshop Certificate.pdf"
+    },
+    {
+      "id": 3,
+      "name": "Basic Computer Course",
+      "issuer": "Board",
+      "date": "2023",
+      "file": "assets/certificates/BasicComputerCourse.pdf"
+    },
+    {
+      "id": 4,
+      "name": "HTML Certificate",
+      "issuer": "Online Platform",
+      "date": "2024",
+      "file": "assets/certificates/HTML certificate.pdf"
+    }
+  ],
+  "_comment_certifications": "=== ACHIEVEMENTS SECTION left panel — simple text list, no PDF attached ===",
+  "certifications": [
+    "Basic Computer Certification",
+    "HTML & CSS Certification",
+    "AI Tools Workshop Certification — B10X"
+  ],
+  "_comment_achievements": "=== ACHIEVEMENTS SECTION right panel — simple text list ===",
+  "achievements": [
+    "Selected for Data Analytics Internship at iStudio through competitive iCAT test",
+    "Participated in college-level & inter-college hackathons (BharatYatra project)",
+    "Building & sharing analytics learning journey publicly on @suraj.analytics"
+  ],
+  "_comment_semResults": "=== ABOUT TAB 'Academic Results' — semester GPA cards, file can be .pdf or .jpg ===",
+  "semResults": [
+    {
+      "id": 1,
+      "name": "1st Semester",
+      "gpa": "8.2",
+      "file": "assets/sem_result/1st_sem_result.jpg"
+    },
+    {
+      "id": 2,
+      "name": "2nd Semester",
+      "gpa": "8.14",
+      "file": "assets/sem_result/2nd_sem_result.jpg"
+    }
+  ],
+  "_comment_internships": "=== INTERNSHIPS SECTION — status: 'ongoing' or 'completed', empty array [] shows 'seeking opportunities' message ===",
+  "internships": [
+    {
+      "id": 1,
+      "company": "iStudio",
+      "title": "Data Analytics Intern",
+      "duration": "July 2026 - October 2026 (3 Months)",
+      "status": "Selected",
+      "description": "Selected for Data Analytics Internship at iStudio through the competitive iCAT (Internship Common Aptitude Test). Internship duration: July–October 2026. Will work on real datasets, data cleaning, and business reporting.",
+      "offerLetterUrl": "/assets/internships/data_analytics_internship/internship_studio(1st)/intern_offer_letter.png",
+      "certificateUrl": "/assets/internships/data_analytics_internship/internship_studio(1st)/certificate_of_participant.png"
+    }
+  ],
+  "_comment_social": "=== 'FOLLOW THE JOURNEY' SECTION — 4 social cards + Drive folder link for 'Full Excel Portfolio' card ===",
+  "social": {
+    "github": "https://github.com/codewithsuraj33-sketch",
+    "linkedin": "https://linkedin.com/in/suraj-adhikary-b09230396",
+    "instagram": "https://instagram.com/suraj.analytics",
+    "youtube": "https://youtube.com/@suraj.analytics",
+    "driveFolder": "https://drive.google.com/drive/folders/1sSJB_LfSZKhqWiDxa2FCN3qR4KjOECCQ"
+  },
+  "_comment_tools": "=== TOOLS I USE — icon strip, emoji + name pairs ===",
+  "tools": [
+    { "name": "VS Code", "icon": "💻" },
+    { "name": "Excel", "icon": "📊" },
+    { "name": "MySQL", "icon": "🗄️" },
+    { "name": "Python", "icon": "🐍" },
+    { "name": "Jupyter", "icon": "📓" },
+    { "name": "Power BI", "icon": "⚡" },
+    { "name": "GitHub", "icon": "🐙" },
+    { "name": "Google Sheets", "icon": "📋" }
+  ],
+  "_comment_notes": "=== NOTES / LEARNING RESOURCES SECTION — dynamic note cards, status: 'Available' or 'Coming Soon' ===",
+  "notes": [
+    {
+      "id": 1,
+      "title": "SQL Roadmap",
+      "category": "SQL",
+      "description": "Complete SQL learning roadmap from database fundamentals to advanced queries.",
+      "pages": 20,
+      "status": "Available",
+      "icon": "🗄️",
+      "file": "assets/notes/sql-roadmap.pdf"
+    },
+    {
+      "id": 2,
+      "title": "Data Analytics Roadmap",
+      "category": "Data Analytics",
+      "description": "A structured roadmap covering Excel, SQL, Python, Power BI and analytics projects.",
+      "pages": 15,
+      "status": "Available",
+      "icon": "📊",
+      "file": "assets/notes/data-analytics-roadmap.pdf"
+    },
+    {
+      "id": 3,
+      "title": "Excel Notes",
+      "category": "Excel",
+      "description": "Handwritten and redesigned Excel notes covering formulas, functions, lookup and data analysis.",
+      "pages": 30,
+      "status": "Available",
+      "icon": "📗",
+      "file": "assets/notes/excel-notes.pdf"
+    },
+    {
+      "id": 4,
+      "title": "Python Notes",
+      "category": "Python",
+      "description": "Python learning notes covering programming fundamentals and data analysis basics.",
+      "pages": 0,
+      "status": "Coming Soon",
+      "icon": "🐍",
+      "file": ""
+    }
+  ],
+  "lastUpdated": "2025-01-01"
+}
