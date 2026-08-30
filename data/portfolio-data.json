@@ -244,20 +244,20 @@
   "notes": [
     {
       "id": 1,
-      "title": "SQL Roadmap",
+      "title": "SQL Notes",
       "category": "SQL",
-      "description": "Complete SQL learning roadmap from database fundamentals to advanced queries.",
-      "pages": 20,
+      "description": "Complete SQL learning notes from database fundamentals to advanced queries.",
+      "pages": 78,
       "status": "Available",
       "icon": "🗄️",
-      "file": "assets/notes/sql-roadmap.pdf"
+      "file": "assets/notes/sql-learning-note.pdf"
     },
     {
       "id": 2,
       "title": "Data Analytics Roadmap",
       "category": "Data Analytics",
       "description": "A structured roadmap covering Excel, SQL, Python, Power BI and analytics projects.",
-      "pages": 15,
+      "pages": 9,
       "status": "Available",
       "icon": "📊",
       "file": "assets/notes/data-analytics-roadmap.pdf"
@@ -268,19 +268,19 @@
       "category": "Excel",
       "description": "Handwritten and redesigned Excel notes covering formulas, functions, lookup and data analysis.",
       "pages": 30,
-      "status": "Available",
+      "status": "Coming Soon",
       "icon": "📗",
-      "file": "assets/notes/excel-notes.pdf"
+      "file": ""
     },
     {
       "id": 4,
       "title": "Python Notes",
       "category": "Python",
       "description": "Python learning notes covering programming fundamentals and data analysis basics.",
-      "pages": 0,
-      "status": "Coming Soon",
+      "pages": 85,
+      "status": "Available",
       "icon": "🐍",
-      "file": ""
+      "file": "assets/notes/python-learning-notes.pdf"
     }
   ],
   "lastUpdated": "2025-01-01"
