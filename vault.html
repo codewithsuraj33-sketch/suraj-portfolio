@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suraj Adhikary — AI, Automation &amp; Tech Vault</title>
+  <meta name="description"
+    content="Free AI tools, Vibe Coding Security Guide, SQL & Python notes, YouTube tutorials, Telegram community, and collaboration hub by Suraj Adhikary.">
+  <meta name="author" content="Suraj Adhikary">
+  <link rel="canonical" href="https://surajadhikary.netlify.app/vault.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Suraj Adhikary — AI, Automation & Tech Vault">
+  <meta property="og:description"
+    content="YouTube tutorials, Telegram community, free SQL/Python/AI security guides, and collaboration hub.">
+  <meta property="og:url" content="https://surajadhikary.netlify.app/vault.html">
+  <meta property="og:image" content="https://surajadhikary.netlify.app/assets/suraj-profile.jpg">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FFD93D'/><text x='50' y='68' font-size='50' font-weight='bold' text-anchor='middle' font-family='Arial'>SA</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFF8E7;
+      --bg-dark: #0f0f0f;
+      --text: #111111;
+      --text-light: #555555;
+      --surface: #ffffff;
+      --surface-dark: #1a1a1a;
+      --yellow: #FFD93D;
+      --pink: #E11D62;
+      --blue: #1D63DC;
+      --green: #6BCB77;
+      --orange: #FF9F45;
+      --purple: #B983FF;
+      --border: 3px solid var(--text);
+      --shadow: 6px 6px 0 var(--text);
+      --shadow-sm: 4px 4px 0 var(--text);
+      --shadow-lg: 10px 10px 0 var(--text);
+      --trans: all 0.2s ease;
+    }
+
+    body.dark-mode {
+      --bg: #0f0f0f;
+      --text: #ffffff;
+      --text-light: #bbbbbb;
+      --surface: #1a1a1a;
+      --border: 3px solid #ffffff;
+      --shadow: 6px 6px 0 #ffffff;
+      --shadow-sm: 4px 4px 0 #ffffff;
+      --shadow-lg: 10px 10px 0 #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 84px;
+    }
+
+    body {
+      font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      background-image: radial-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+      background-size: 26px 26px;
+      line-height: 1.55;
+      min-height: 100vh;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    body.dark-mode {
+      background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    }
+
+    h1, h2, h3 {
+      font-family: 'Archivo Black', system-ui, sans-serif;
+      letter-spacing: 0.4px;
+      font-weight: 900;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg);
+      border-bottom: 4px solid var(--text);
+    }
+
+    .topbar-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0.8rem 1.2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+    }
+
+    .brand-pill {
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 0.95rem;
+      background: var(--yellow);
+      color: #000;
+      padding: 0.42rem 0.95rem;
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      transform: rotate(-1.5deg);
+      transition: var(--trans);
+      white-space: nowrap;
+    }
+
+    .brand-pill:hover {
+      transform: rotate(1deg) scale(1.03);
+    }
+
+    body.dark-mode .brand-pill {
+      background: var(--purple);
+      color: #fff;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .portfolio-link {
+      background: var(--surface);
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      padding: 0.45rem 0.9rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: var(--trans);
+      white-space: nowrap;
+    }
+
+    .portfolio-link:hover {
+      background: var(--pink);
+      color: #fff;
+      transform: translate(-2px, -2px);
+    }
+
+    .theme-btn {
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--yellow);
+      color: #000;
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      font-size: 1.15rem;
+      transition: var(--trans);
+    }
+
+    body.dark-mode .theme-btn {
+      background: var(--purple);
+      color: #fff;
+    }
+
+    .theme-btn:hover {
+      transform: rotate(15deg) scale(1.06);
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.8rem 1.2rem 3.5rem;
+    }
+
+    /* PROFILE CARD */
+    .profile-card {
+      background: var(--surface);
+      border: var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: 1.8rem 1.5rem;
+      margin-bottom: 1.8rem;
+      position: relative;
+    }
+
+    .profile-top {
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+      flex-wrap: wrap;
+    }
+
+    .avatar-box {
+      width: 78px;
+      height: 78px;
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      background: var(--purple);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 2rem;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .avatar-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-meta {
+      flex: 1;
+      min-width: 220px;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .pill-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.25rem 0.65rem;
+      border: 2px solid var(--text);
+      box-shadow: 2px 2px 0 var(--text);
+      background: var(--green);
+      color: #000;
+    }
+
+    .pill-badge.views {
+      background: var(--yellow);
+      color: #000;
+    }
+
+    .profile-title {
+      font-size: clamp(1.55rem, 4vw, 2.2rem);
+      line-height: 1.15;
+      margin-bottom: 0.35rem;
+    }
+
+    .profile-sub {
+      color: var(--text-light);
+      font-size: 0.98rem;
+      font-weight: 500;
+    }
+
+    .hl {
+      background: var(--yellow);
+      color: #000;
+      padding: 0.05rem 0.35rem;
+      border: 2px solid var(--text);
+      font-weight: 700;
+      display: inline-block;
+    }
+
+    body.dark-mode .hl {
+      background: var(--purple);
+      color: #fff;
+    }
+
+    /* 4 PRIMARY ACTION BUTTONS */
+    .section-label {
+      display: inline-block;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 1.1rem;
+      padding: 0.35rem 0.9rem;
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      background: var(--yellow);
+      color: #000;
+      margin-bottom: 1rem;
+      transform: rotate(-1deg);
+    }
+
+    .primary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .action-card {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      padding: 1.05rem 1.1rem;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      transition: var(--trans);
+      position: relative;
+    }
+
+    .action-card:hover {
+      transform: translate(3px, 3px);
+      box-shadow: 2px 2px 0 var(--text);
+    }
+
+    .action-yt {
+      background: var(--pink);
+      color: #fff;
+    }
+
+    .action-tg {
+      background: var(--blue);
+      color: #fff;
+    }
+
+    .action-notes {
+      background: var(--green);
+      color: #000;
+    }
+
+    .action-collab {
+      background: var(--yellow);
+      color: #000;
+    }
+
+    .action-icon {
+      font-size: 1.8rem;
+      width: 46px;
+      height: 46px;
+      background: #fff;
+      color: #111;
+      border: 2.5px solid #111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .action-text strong {
+      display: block;
+      font-family: 'Archivo Black', sans-serif;
+      font-size: 1.02rem;
+      line-height: 1.2;
+      margin-bottom: 0.2rem;
+    }
+
+    .action-text span {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0.95;
+    }
+
+    /* EMAIL COPY STRIP */
+    .collab-bar {
+      background: var(--surface);
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      padding: 0.85rem 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.4rem;
+    }
+
+    .collab-bar-text {
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .collab-bar-text code {
+      background: var(--bg);
+      border: 2px solid var(--text);
+      padding: 0.15rem 0.45rem;
+      font-family: inherit;
+      font-weight: 700;
+    }
+
+    .copy-btn {
+      background: var(--orange);
+      color: #000;
+      border: 2.5px solid var(--text);
+      box-shadow: 3px 3px 0 var(--text);
+      padding: 0.45rem 0.95rem;
+      font-weight: 700;
+      font-size: 0.86rem;
+      transition: var(--trans);
+    }
+
+    .copy-btn:hover {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 var(--text);
+    }
+
+    /* FILTER TABS */
+    .vault-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.2rem;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 2.5px solid var(--text);
+      box-shadow: 3px 3px 0 var(--text);
+      padding: 0.4rem 0.85rem;
+      font-weight: 700;
+      font-size: 0.85rem;
+      transition: var(--trans);
+    }
+
+    .filter-btn.active {
+      background: var(--purple);
+      color: #fff;
+      transform: translate(1px, 1px);
+      box-shadow: 2px 2px 0 var(--text);
+    }
+
+    /* RESOURCE CARDS */
+    .vault-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.15rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .vault-card {
+      background: var(--surface);
+      border: var(--border);
+      box-shadow: var(--shadow);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.8rem;
+      transition: var(--trans);
+    }
+
+    .vault-card:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .vault-card.hidden {
+      display: none;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+
+    .card-emoji {
+      font-size: 1.7rem;
+    }
+
+    .card-cat {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 0.2rem 0.55rem;
+      border: 2px solid var(--text);
+      background: var(--yellow);
+      color: #000;
+    }
+
+    .card-cat.ai { background: var(--pink); color: #fff; }
+    .card-cat.data { background: var(--blue); color: #fff; }
+    .card-cat.kit { background: var(--green); color: #000; }
+
+    .vault-card h3 {
+      font-size: 1.05rem;
+      line-height: 1.3;
+    }
+
+    .vault-card p {
+      font-size: 0.88rem;
+      color: var(--text-light);
+      font-weight: 500;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding-top: 0.4rem;
+      border-top: 2px dashed rgba(128, 128, 128, 0.35);
+    }
+
+    .card-meta {
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .open-btn {
+      display: inline-block;
+      background: var(--text);
+      color: var(--bg);
+      padding: 0.42rem 0.85rem;
+      font-weight: 700;
+      font-size: 0.82rem;
+      border: 2px solid var(--text);
+      transition: var(--trans);
+    }
+
+    .open-btn:hover {
+      background: var(--yellow);
+      color: #000;
+    }
+
+    /* SOCIAL MINI STRIP */
+    .social-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .mini-social {
+      background: var(--surface);
+      border: 2.5px solid var(--text);
+      box-shadow: 3px 3px 0 var(--text);
+      padding: 0.5rem 0.95rem;
+      font-weight: 700;
+      font-size: 0.88rem;
+      transition: var(--trans);
+    }
+
+    .mini-social:hover {
+      background: var(--yellow);
+      color: #000;
+      transform: translate(-2px, -2px);
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-light);
+      padding-top: 1rem;
+      border-top: 3px solid var(--text);
+    }
+
+    @media (max-width: 640px) {
+      .primary-grid,
+      .vault-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .profile-card {
+        padding: 1.3rem 1.1rem;
+      }
+
+      .portfolio-link {
+        font-size: 0.8rem;
+        padding: 0.4rem 0.7rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand-pill">SURAJ ADHIKARY</a>
+      <div class="nav-actions">
+        <a href="index.html" class="portfolio-link">← Full Portfolio</a>
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle Dark Mode">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- PROFILE INTRO -->
+    <section class="profile-card">
+      <div class="profile-top">
+        <div class="avatar-box">
+          <img src="assets/suraj-profile.jpg" alt="Suraj Adhikary"
+            onerror="this.style.display='none'; this.parentElement.textContent='SA';">
+        </div>
+        <div class="profile-meta">
+          <div class="tag-row">
+            <span class="pill-badge">⚡ AI, Automation &amp; Tech Vault</span>
+            <span class="pill-badge views">💻 PC + 📱 Mobile Workflows</span>
+          </div>
+          <h1 class="profile-title">Suraj Adhikary</h1>
+          <p class="profile-sub">B.Tech CSE &amp; Data Science · Building <span class="hl">AI Automation</span>, PC/Mobile Tech Workflows &amp; Practical Projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 MAIN BUTTONS -->
+    <div class="section-label">🚀 Quick Access</div>
+    <section class="primary-grid" aria-label="Main links">
+      <a class="action-card action-yt" href="https://youtube.com/@suraajadhikary" target="_blank" rel="noopener noreferrer">
+        <div class="action-icon">▶️</div>
+        <div class="action-text">
+          <strong>YouTube Tutorials</strong>
+          <span>@suraajadhikary · AI, PC &amp; Mobile Tech</span>
+        </div>
+      </a>
+
+      <a class="action-card action-tg" href="https://t.me/surajadhikary_ai_tech" target="_blank" rel="noopener noreferrer">
+        <div class="action-icon">✈️</div>
+        <div class="action-text">
+          <strong>Telegram Community</strong>
+          <span>@surajadhikary_ai_tech · Prompts &amp; Kits</span>
+        </div>
+      </a>
+
+      <a class="action-card action-notes" href="#resources">
+        <div class="action-icon">📚</div>
+        <div class="action-text">
+          <strong>Free Notes &amp; Vault</strong>
+          <span>SQL, Python, Roadmap &amp; Security Guides</span>
+        </div>
+      </a>
+
+      <a class="action-card action-collab"
+        href="mailto:surajadhikary880@gmail.com?subject=Brand%20Collab%20%2F%20Project%20Inquiry%20-%20Suraj%20Adhikary">
+        <div class="action-icon">✉️</div>
+        <div class="action-text">
+          <strong>Collab / Hire Email</strong>
+          <span>Brand Demos, UGC &amp; Tech/Data Projects</span>
+        </div>
+      </a>
+    </section>
+
+    <!-- COLLAB EMAIL COPY BAR -->
+    <div class="collab-bar">
+      <div class="collab-bar-text">
+        💼 Sponsors, Startups &amp; Project Inquiries: <code>surajadhikary880@gmail.com</code>
+      </div>
+      <button type="button" class="copy-btn" id="copyEmailBtn">📋 Copy Email</button>
+    </div>
+
+    <!-- FREE VAULT & NOTES -->
+    <section id="resources">
+      <div class="vault-header">
+        <div class="section-label" style="background: var(--pink); color: #fff; margin-bottom: 0;">🧰 Free Vault &amp; Notes</div>
+        <div class="filter-tabs" role="tablist" aria-label="Filter resources">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI &amp; Security</button>
+          <button type="button" class="filter-btn" data-filter="data">Data Notes</button>
+          <button type="button" class="filter-btn" data-filter="kit">Toolkits</button>
+        </div>
+      </div>
+
+      <div class="vault-grid" id="vaultGrid">
+        <article class="vault-card" data-category="ai">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">🛡️</span>
+              <span class="card-cat ai">AI &amp; Security</span>
+            </div>
+            <h3>Vibe Coding Security Audit Guide</h3>
+            <p>30 critical vulnerabilities &amp; checklist for anyone building apps with AI coding tools.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">📄 PDF · 30 Checks</span>
+            <a class="open-btn" href="https://t.me/surajadhikary_ai_tech/52" target="_blank" rel="noopener noreferrer">Get Guide →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="ai">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">⚖️</span>
+              <span class="card-cat ai">AI &amp; Legal</span>
+            </div>
+            <h3>Privacy &amp; Legal Audit Prompts</h3>
+            <p>Ready-to-use audit prompts to protect AI-built apps from data &amp; compliance risks.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">📝 Prompt Pack</span>
+            <a class="open-btn" href="https://t.me/surajadhikary_ai_tech" target="_blank" rel="noopener noreferrer">Open in TG →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="data">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">🗄️</span>
+              <span class="card-cat data">Data Notes</span>
+            </div>
+            <h3>Complete SQL Learning Notes</h3>
+            <p>From database fundamentals, JOINs &amp; GROUP BY to real interview queries.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">📄 78 Pages PDF</span>
+            <a class="open-btn" href="assets/notes/sql-learning-note.pdf" target="_blank" rel="noopener noreferrer">Read PDF →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="data">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">🐍</span>
+              <span class="card-cat data">Data Notes</span>
+            </div>
+            <h3>Python Programming &amp; Data Notes</h3>
+            <p>Step-by-step Python fundamentals, functions, and data analysis starter notes.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">📄 85 Pages PDF</span>
+            <a class="open-btn" href="assets/notes/python-learning-notes.pdf" target="_blank" rel="noopener noreferrer">Read PDF →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="data">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">📊</span>
+              <span class="card-cat data">Roadmap</span>
+            </div>
+            <h3>Data Analytics Roadmap</h3>
+            <p>Structured blueprint covering Excel, SQL, Python, Power BI &amp; real projects.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">📄 9 Pages PDF</span>
+            <a class="open-btn" href="assets/notes/data-analytics-roadmap.pdf" target="_blank" rel="noopener noreferrer">Read PDF →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="kit">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">📱</span>
+              <span class="card-cat kit">Mobile Setup</span>
+            </div>
+            <h3>Run Claude Code on Android (Free)</h3>
+            <p>Full mobile setup guide + live localhost coding proof without expensive API bills.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">🎥 Video Guide</span>
+            <a class="open-btn" href="https://youtu.be/Uo0eDZO5HHY" target="_blank" rel="noopener noreferrer">Watch Now →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="kit">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">🎬</span>
+              <span class="card-cat kit">Creator Kit</span>
+            </div>
+            <h3>Edit-Kit &amp; 41 Claude Video Skills</h3>
+            <p>Automated video editing assets, overlays, sound effects &amp; workflows.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">📦 Telegram Vault</span>
+            <a class="open-btn" href="https://t.me/surajadhikary_ai_tech" target="_blank" rel="noopener noreferrer">Download →</a>
+          </div>
+        </article>
+
+        <article class="vault-card" data-category="kit">
+          <div>
+            <div class="card-top">
+              <span class="card-emoji">🎓</span>
+              <span class="card-cat kit">Student Perks</span>
+            </div>
+            <h3>1 College ID = 5 Pro Student Tools</h3>
+            <p>Official free student packs: GitHub Pro, Microsoft 365, Canva, Figma &amp; Notion.</p>
+          </div>
+          <div class="card-footer">
+            <span class="card-meta">✅ 100% Official</span>
+            <a class="open-btn" href="https://t.me/surajadhikary_ai_tech" target="_blank" rel="noopener noreferrer">View Links →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOCIAL LINKS -->
+    <div class="social-strip">
+      <a class="mini-social" href="https://instagram.com/suraajadhikary" target="_blank" rel="noopener noreferrer">📸 Instagram (@suraajadhikary)</a>
+      <a class="mini-social" href="https://linkedin.com/in/suraj-adhikary-b09230396" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+      <a class="mini-social" href="https://github.com/codewithsuraj33-sketch" target="_blank" rel="noopener noreferrer">⌨️ GitHub</a>
+      <a class="mini-social" href="index.html">🌐 Main Portfolio</a>
+    </div>
+
+    <footer class="footer">
+      © <span id="year"></span> Suraj Adhikary · Built for AI, Automation &amp; Practical Tech ⚡
+    </footer>
+  </main>
+
+  <script>
+    const themeBtn = document.getElementById('themeBtn');
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme === 'dark') {
+      document.body.classList.add('dark-mode');
+      themeBtn.textContent = '☀️';
+    }
+
+    themeBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      const isDark = document.body.classList.contains('dark-mode');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
+      themeBtn.textContent = isDark ? '☀️' : '🌙';
+    });
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.vault-card');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('hidden', !match);
+        });
+      });
+    });
+
+    const copyBtn = document.getElementById('copyEmailBtn');
+    copyBtn.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('surajadhikary880@gmail.com');
+        copyBtn.textContent = '✅ Email Copied!';
+      } catch {
+        copyBtn.textContent = '✉️ surajadhikary880@gmail.com';
+      }
+      setTimeout(() => {
+        copyBtn.textContent = '📋 Copy Email';
+      }, 2200);
+    });
+  </script>
+</body>
+
+</html>

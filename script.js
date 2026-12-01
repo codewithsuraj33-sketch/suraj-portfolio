@@ -381,6 +381,7 @@ function renderNotes() {
   }
 
   const categoryColors = {
+    'AI & Security': '#E11D62',
     'SQL': '#1D63DC',
     'Data Analytics': '#FFD93D',
     'Excel': '#6BCB77',
@@ -500,17 +501,23 @@ function renderSocial() {
   if (!socialGrid) return;
 
   socialGrid.innerHTML = `
-    <a class="social-card reveal" href="${social.github || '#'}" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="${escapeHTML(social.github || 'https://github.com/codewithsuraj33-sketch')}" target="_blank" rel="noopener noreferrer">
       <span class="social-icon">⌨️</span><strong>GitHub</strong><span>codewithsuraj33-sketch</span>
     </a>
-    <a class="social-card reveal" href="${social.linkedin || '#'}" target="_blank" rel="noopener">
+    <a class="social-card reveal" href="${escapeHTML(social.linkedin || 'https://linkedin.com/in/suraj-adhikary-b09230396')}" target="_blank" rel="noopener noreferrer">
       <span class="social-icon">💼</span><strong>LinkedIn</strong><span>Suraj Adhikary</span>
     </a>
-    <a class="social-card reveal" href="${social.instagram || '#'}" target="_blank" rel="noopener">
-      <span class="social-icon">📸</span><strong>Instagram</strong><span>@suraj.analytics</span>
+    <a class="social-card reveal" href="${escapeHTML(social.instagram || 'https://instagram.com/suraajadhikary')}" target="_blank" rel="noopener noreferrer">
+      <span class="social-icon">📸</span><strong>Instagram</strong><span>@suraajadhikary</span>
     </a>
-    <a class="social-card reveal" href="${social.youtube || '#'}" target="_blank" rel="noopener">
-      <span class="social-icon">▶️</span><strong>YouTube</strong><span>@suraj.analytics</span>
+    <a class="social-card reveal" href="${escapeHTML(social.youtube || 'https://youtube.com/@suraajadhikary')}" target="_blank" rel="noopener noreferrer">
+      <span class="social-icon">▶️</span><strong>YouTube</strong><span>@suraajadhikary</span>
+    </a>
+    <a class="social-card reveal" href="${escapeHTML(social.telegram || 'https://t.me/surajadhikary_ai_tech')}" target="_blank" rel="noopener noreferrer">
+      <span class="social-icon">✈️</span><strong>Telegram Vault</strong><span>@surajadhikary_ai_tech</span>
+    </a>
+    <a class="social-card reveal" href="${escapeHTML(social.vault || 'vault.html')}">
+      <span class="social-icon">⚡</span><strong>AI &amp; Tech Vault</strong><span>Free Notes &amp; Guides</span>
     </a>`;
 }
 

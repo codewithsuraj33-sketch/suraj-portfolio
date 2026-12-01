@@ -262,13 +262,17 @@ His work focuses on turning raw data into useful decisions through **Excel, SQL,
 
 <a href="https://surajadhikary.netlify.app/"><strong>PORTFOLIO</strong></a>
 &nbsp;•&nbsp;
+<a href="https://surajadhikary.netlify.app/vault.html"><strong>AI VAULT</strong></a>
+&nbsp;•&nbsp;
 <a href="https://github.com/codewithsuraj33-sketch"><strong>GITHUB</strong></a>
 &nbsp;•&nbsp;
 <a href="https://www.linkedin.com/in/suraj-adhikary-b09230396"><strong>LINKEDIN</strong></a>
 &nbsp;•&nbsp;
-<a href="https://www.instagram.com/suraj.analytics/"><strong>INSTAGRAM</strong></a>
+<a href="https://www.instagram.com/suraajadhikary/"><strong>INSTAGRAM</strong></a>
 &nbsp;•&nbsp;
-<a href="https://www.youtube.com/@suraj.analytics"><strong>YOUTUBE</strong></a>
+<a href="https://www.youtube.com/@suraajadhikary"><strong>YOUTUBE</strong></a>
+&nbsp;•&nbsp;
+<a href="https://t.me/surajadhikary_ai_tech"><strong>TELEGRAM</strong></a>
 
 </div>
 

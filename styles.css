@@ -339,6 +339,8 @@ body.dark-mode .logo{background:var(--purple);color:#fff}
 .nav-link.active{background:var(--yellow);border-color:var(--text);color:#000}
 body.dark-mode .nav-link.active{background:var(--purple);color:#fff}
 .nav-icons{display:flex;gap:.5rem;align-items:center}
+.vault-nav-btn{border:var(--border);box-shadow:var(--shadow-sm);padding:.45rem .85rem;font-weight:700;font-size:.88rem;background:var(--pink);color:#fff;transition:var(--trans);white-space:nowrap;height:48px;display:inline-flex;align-items:center;justify-content:center}
+.vault-nav-btn:hover{background:var(--yellow);color:#000;transform:translate(-2px,-2px)}
 .theme-toggle{border:var(--border);box-shadow:var(--shadow-sm);padding:.45rem .65rem;cursor:pointer;font-size:1.3rem;transition:var(--trans);display:flex;align-items:center;justify-content:center;width:48px;height:48px;background:var(--yellow);color:#000}
 .theme-toggle:hover{transform:rotate(25deg) scale(1.08)}
 body.dark-mode .theme-toggle{background:var(--purple);color:#fff}
@@ -1046,6 +1048,8 @@ body.dark-mode .social-card{background:var(--surface-dark);color:#fff}
 .social-card:nth-child(2):hover{background:var(--blue);color:#fff}
 .social-card:nth-child(3):hover{background:var(--pink);color:#fff}
 .social-card:nth-child(4):hover{background:var(--red);color:#fff}
+.social-card:nth-child(5):hover{background:var(--blue);color:#fff}
+.social-card:nth-child(6):hover{background:var(--yellow);color:#000}
 .social-card:hover{transform:translate(-4px,-4px);box-shadow:var(--shadow)}
 .social-icon{font-size:2.3rem}
 .social-card strong{font-size:1.1rem;font-weight:900}

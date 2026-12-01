@@ -2,10 +2,10 @@
   "_comment_profile": "=== PERSONAL INFO — Hero section, About Me, Contact section mein use hota hai ===",
   "profile": {
     "name": "Suraj Adhikary",
-    "title": "Aspiring Data Analyst",
-    "tagline": "Turning raw data into real business decisions.",
-    "bio": "B.Tech CSE & Data Science student building a public, proof-backed analytics portfolio.",
-    "fullBio": "Hi, I'm <strong>Suraj Adhikary</strong> from Malkangiri, Odisha — currently in Bhubaneswar pursuing <strong>B.Tech in Computer Science & Data Science (2025–2029)</strong> at Bhubaneswar Engineering College (BEC), Khordha.\nI build <strong>verifiable, self-driven data projects</strong> — interactive Excel dashboards, data cleaning pipelines and business-insight reports. My goal: turn raw data into practical business decisions through <strong>Excel, SQL, Python and Power BI</strong>.\nI share my analytics learning journey publicly on <strong>@suraj.analytics</strong> (Instagram & YouTube).",
+    "title": "AI, Automation & Tech Builder",
+    "tagline": "Building AI workflows, automation & practical systems.",
+    "bio": "B.Tech CSE & Data Science student building AI automation, PC & mobile tech workflows, full-stack apps, and data analytics projects.",
+    "fullBio": "Hi, I'm <strong>Suraj Adhikary</strong> from Malkangiri, Odisha — currently in Bhubaneswar pursuing <strong>B.Tech in Computer Science & Data Science (2025–2029)</strong> at Bhubaneswar Engineering College (BEC), Khordha.\nI build and test <strong>practical AI automation, PC &amp; mobile workflows, Python/Flask &amp; Next.js applications (like AgroVision AI, AutoShortBot, and X-Guardian AI), and data analytics dashboards</strong>.\nI document everything publicly on <strong>@suraajadhikary</strong> (YouTube &amp; Instagram) and share free guides, prompts &amp; security checklists in my Telegram Vault (<strong>@surajadhikary_ai_tech</strong>).",
     "email": "surajadhikary880@gmail.com",
     "phone": "+919348676697",
     "location": "Bhubaneswar, Odisha",
@@ -17,22 +17,22 @@
     "classXII": "82% — Odisha Board",
     "profileImage": "assets/suraj-profile.jpg",
     "resumeFile": "assets/suraj-adhikary-resume.pdf",
-    "currentlyLearning": "Pandas & Power BI",
-    "footerTagline": "Built with ❤️, data & late-night coffee ☕",
+    "currentlyLearning": "AI Automation, System Building & Power BI",
+    "footerTagline": "Built with ❤️, AI workflows & code ⚡",
     "heroTypingTexts": [
-      "Turning raw data into real business decisions.",
-      "Building dashboards that tell stories.",
-      "Data cleaning, analysis & visualization.",
-      "Excel × SQL × Python × Power BI."
+      "Building AI workflows, automation & practical systems.",
+      "PC & mobile tech workflows that save real time.",
+      "Python, AI tools, full-stack apps & data insights.",
+      "B.Tech CSE & Data Science • @suraajadhikary."
     ],
     "resumeHighlights": [
       "B.Tech CSE & Data Science — CGPA 8.14",
-      "5+ Data Analytics Projects Completed",
-      "iStudio Data Analytics Intern (Selected)",
-      "Excel, SQL, Python, Power BI"
+      "8+ AI, Automation, Web & Data Projects Completed",
+      "iStudio Data Analytics Intern (Selected via iCAT)",
+      "AI & Tech Content Creator (@suraajadhikary)"
     ]
   },
-  "_comment_stats": "=== HERO SECTION — 3 counter boxes (CGPA, Projects, Certifications) ===",
+  "_comment_stats": "=== HERO SECTION — 3 counter boxes ===",
   "stats": [
     {
       "label": "CGPA",
@@ -41,7 +41,7 @@
     },
     {
       "label": "Projects",
-      "value": 5,
+      "value": 8,
       "decimal": false
     },
     {
@@ -68,14 +68,14 @@
     },
     {
       "id": 3,
-      "name": "Python + NumPy",
+      "name": "Python + AI/Flask",
       "level": "Int",
-      "rating": 3,
-      "description": "Loops, functions, arrays, data analysis basics"
+      "rating": 4,
+      "description": "Flask, NumPy, FFmpeg Automation, AI APIs, Telegram Bots"
     },
     {
       "id": 4,
-      "name": "Pandas",
+      "name": "Pandas & Data Prep",
       "level": "Lrn",
       "rating": 2,
       "description": "DataFrames, data cleaning, groupby operations"
@@ -89,16 +89,76 @@
     },
     {
       "id": 6,
-      "name": "HTML + CSS",
+      "name": "Web & AI Workflows",
       "level": "Int",
-      "rating": 3,
-      "description": "Semantic HTML, responsive layouts"
+      "rating": 4,
+      "description": "HTML, CSS, JavaScript, Next.js, Claude Code, PC & Mobile Workflows"
     }
   ],
-  "_comment_projects": "=== FEATURED PROJECTS SECTION — flip cards, 'link' should be Drive/GitHub URL ===",
+  "_comment_projects": "=== FEATURED PROJECTS SECTION — flip cards, 'link' should be Drive/GitHub/Live URL ===",
   "projects": [
     {
       "id": 1,
+      "title": "AgroVision AI",
+      "emoji": "🌾",
+      "description": "Python/Flask AI crop-disease detection system using uploaded images, with weather, soil dashboards & SQLite/Postgres storage for farmers.",
+      "tech": [
+        "Python",
+        "Flask",
+        "AI/ML"
+      ],
+      "link": "https://github.com/codewithsuraj33-sketch/AgroVision-AI"
+    },
+    {
+      "id": 2,
+      "title": "AutoShortBot",
+      "emoji": "🤖",
+      "description": "Automated Telegram-to-YouTube Shorts pipeline using FFmpeg video editing & OpenAI metadata generation.",
+      "tech": [
+        "Python",
+        "FFmpeg",
+        "Telegram Bot"
+      ],
+      "link": "https://github.com/codewithsuraj33-sketch/AutoShortBot"
+    },
+    {
+      "id": 3,
+      "title": "X-Guardian AI",
+      "emoji": "🛡️",
+      "description": "AI-powered industrial safety monitoring & response system detecting safety gear compliance via live camera streams and interactive floor plans.",
+      "tech": [
+        "TypeScript",
+        "AI Safety",
+        "Live Video"
+      ],
+      "link": "https://github.com/codewithsuraj33-sketch/x-guardian-ai"
+    },
+    {
+      "id": 4,
+      "title": "KisanMart",
+      "emoji": "🚜",
+      "description": "Full-stack Next.js + Supabase e-commerce platform for Indian farm inputs with Razorpay checkout, crop advisory, shipment tracking & admin analytics.",
+      "tech": [
+        "Next.js",
+        "Supabase",
+        "TypeScript"
+      ],
+      "link": "https://github.com/codewithsuraj33-sketch/KisanMart"
+    },
+    {
+      "id": 5,
+      "title": "Life RPG",
+      "emoji": "⚔️",
+      "description": "Full-stack gamified productivity web app turning daily habits & goals into quests with XP, streaks, achievements & global leaderboard.",
+      "tech": [
+        "TypeScript",
+        "Full-Stack",
+        "Vercel"
+      ],
+      "link": "https://life-rpg-sooty.vercel.app"
+    },
+    {
+      "id": 6,
       "title": "Vrinda Store Sales Dashboard",
       "emoji": "🛍️",
       "description": "Interactive Excel KPI dashboard with month, channel & category slicers. Maharashtra revenue ₹2.99M · Women placed 64% of orders · 92% delivery success rate.",
@@ -110,7 +170,7 @@
       "link": "https://drive.google.com/file/d/1-tIv6x1Kuv8tG5KOuC2dbmHqkGMWIR2f/view"
     },
     {
-      "id": 2,
+      "id": 7,
       "title": "Swiggy Orders Data Cleaning",
       "emoji": "🍔",
       "description": "Cleaned 130+ raw order records with inconsistent merged fields, missing delimiters and case mismatches. Used TEXTJOIN for analysis-ready output.",
@@ -122,40 +182,16 @@
       "link": "https://drive.google.com/file/d/1L_lJeTexj_gFOZ61ClPJY2mncHAHh0r2/view"
     },
     {
-      "id": 3,
-      "title": "Product Sales Revenue Analysis",
-      "emoji": "📦",
-      "description": "XLOOKUP with MAX/MIN to find best & worst sellers. SUMIF category revenue: Electronics ₹4.39L · Clothing ₹72.5K · Accessories ₹86.4K.",
-      "tech": [
-        "Excel",
-        "XLOOKUP",
-        "SUMIF"
-      ],
-      "link": "https://drive.google.com/file/d/1Z1q7QmPFdME5vQl-4TnoA1ByqI6AKDB2/view"
-    },
-    {
-      "id": 4,
-      "title": "AgroVision AI",
-      "emoji": "🌾",
-      "description": "Python/Flask AI crop-disease detection system using uploaded images, with weather and soil dashboards for farmers.",
-      "tech": [
-        "Python",
-        "Flask",
-        "AI/ML"
-      ],
-      "link": "https://github.com/codewithsuraj33-sketch"
-    },
-    {
-      "id": 5,
+      "id": 8,
       "title": "BharatYatra",
       "emoji": "🗺️",
-      "description": "India tourism website built and presented in an inter-college hackathon. Responsive design with destination guides.",
+      "description": "India tourism website built and presented in an inter-college hackathon with destination search, photos, videos & responsive guides.",
       "tech": [
         "HTML",
         "CSS",
         "Web Design"
       ],
-      "link": "https://github.com/codewithsuraj33-sketch"
+      "link": "https://github.com/codewithsuraj33-sketch/BHARATYATRA.COM"
     }
   ],
   "_comment_certificateFiles": "=== ABOUT TAB 'Certificates' — PDF cards with download button. File paths must match assets/certificates/ exactly (case-sensitive!) ===",
@@ -191,8 +227,10 @@
   "_comment_achievements": "=== ACHIEVEMENTS SECTION right panel — simple text list ===",
   "achievements": [
     "Selected for Data Analytics Internship at iStudio through competitive iCAT test",
-    "Participated in college-level & inter-college hackathons (BharatYatra project)",
-    "Building & sharing analytics learning journey publicly on @suraj.analytics"
+    "AI, Automation & Tech Creator on @suraajadhikary (YouTube, Instagram & Telegram)",
+    "Author of Vibe Coding Security Audit Guide (30 Vulnerabilities) & Tech Notes",
+    "Built & shipped real AI/full-stack apps (AgroVision AI, AutoShortBot, X-Guardian AI, KisanMart)",
+    "Participated in college-level & inter-college hackathons (BharatYatra project)"
   ],
   "_comment_semResults": "=== ABOUT TAB 'Academic Results' — semester GPA cards, file can be .pdf or .jpg ===",
   "semResults": [
@@ -217,34 +255,46 @@
       "title": "Data Analytics Intern",
       "duration": "July 2026 - October 2026 (3 Months)",
       "status": "Selected",
-      "description": "Selected for Data Analytics Internship at iStudio through the competitive iCAT (Internship Common Aptitude Test). Internship duration: July–October 2026. Will work on real datasets, data cleaning, and business reporting.",
+      "description": "Selected for Data Analytics Internship at iStudio through the competitive iCAT (Internship Common Aptitude Test). Internship duration: July–October 2026. Working on real datasets, data cleaning, and business reporting.",
       "offerLetterUrl": "assets/internships/data_analytics_internship/internship_studio(1st)/intern_offer_letter.png",
       "certificateUrl": "assets/internships/data_analytics_internship/internship_studio(1st)/certificate_of_participant.png"
     }
   ],
-  "_comment_social": "=== 'FOLLOW THE JOURNEY' SECTION — 4 social cards + Drive folder link for 'Full Excel Portfolio' card ===",
+  "_comment_social": "=== 'FOLLOW THE JOURNEY' SECTION ===",
   "social": {
     "github": "https://github.com/codewithsuraj33-sketch",
     "linkedin": "https://linkedin.com/in/suraj-adhikary-b09230396",
-    "instagram": "https://instagram.com/suraj.analytics",
-    "youtube": "https://youtube.com/@suraj.analytics",
+    "instagram": "https://instagram.com/suraajadhikary",
+    "youtube": "https://youtube.com/@suraajadhikary",
+    "telegram": "https://t.me/surajadhikary_ai_tech",
+    "vault": "vault.html",
     "driveFolder": "https://drive.google.com/drive/folders/1sSJB_LfSZKhqWiDxa2FCN3qR4KjOECCQ"
   },
   "_comment_tools": "=== TOOLS I USE — icon strip, emoji + name pairs ===",
   "tools": [
     { "name": "VS Code", "icon": "💻" },
-    { "name": "Excel", "icon": "📊" },
-    { "name": "MySQL", "icon": "🗄️" },
     { "name": "Python", "icon": "🐍" },
-    { "name": "Jupyter", "icon": "📓" },
+    { "name": "Claude AI", "icon": "🤖" },
+    { "name": "SQL / Supabase", "icon": "🗄️" },
+    { "name": "Excel", "icon": "📊" },
     { "name": "Power BI", "icon": "⚡" },
-    { "name": "GitHub", "icon": "🐙" },
-    { "name": "Google Sheets", "icon": "📋" }
+    { "name": "FFmpeg", "icon": "🎬" },
+    { "name": "GitHub", "icon": "🐙" }
   ],
   "_comment_notes": "=== NOTES / LEARNING RESOURCES SECTION — dynamic note cards, status: 'Available' or 'Coming Soon' ===",
   "notes": [
     {
       "id": 1,
+      "title": "Vibe Coding Security Audit Guide",
+      "category": "AI & Security",
+      "description": "30 critical vulnerabilities & security checklist for AI-assisted coding workflows.",
+      "pages": 0,
+      "status": "Available",
+      "icon": "🛡️",
+      "file": "https://t.me/surajadhikary_ai_tech/52"
+    },
+    {
+      "id": 2,
       "title": "SQL Notes",
       "category": "SQL",
       "description": "Complete SQL learning notes from database fundamentals to advanced queries.",
@@ -254,7 +304,17 @@
       "file": "assets/notes/sql-learning-note.pdf"
     },
     {
-      "id": 2,
+      "id": 3,
+      "title": "Python Notes",
+      "category": "Python",
+      "description": "Python learning notes covering programming fundamentals and data analysis basics.",
+      "pages": 85,
+      "status": "Available",
+      "icon": "🐍",
+      "file": "assets/notes/python-learning-notes.pdf"
+    },
+    {
+      "id": 4,
       "title": "Data Analytics Roadmap",
       "category": "Data Analytics",
       "description": "A structured roadmap covering Excel, SQL, Python, Power BI and analytics projects.",
@@ -264,7 +324,7 @@
       "file": "assets/notes/data-analytics-roadmap.pdf"
     },
     {
-      "id": 3,
+      "id": 5,
       "title": "Excel Notes",
       "category": "Excel",
       "description": "Handwritten and redesigned Excel notes covering formulas, functions, lookup and data analysis.",
@@ -272,16 +332,6 @@
       "status": "Coming Soon",
       "icon": "📗",
       "file": ""
-    },
-    {
-      "id": 4,
-      "title": "Python Notes",
-      "category": "Python",
-      "description": "Python learning notes covering programming fundamentals and data analysis basics.",
-      "pages": 85,
-      "status": "Available",
-      "icon": "🐍",
-      "file": "assets/notes/python-learning-notes.pdf"
     }
   ],
   "lastUpdated": "2026-12-01"
