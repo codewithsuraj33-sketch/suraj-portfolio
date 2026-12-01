@@ -8,15 +8,15 @@
   <meta name="description"
     content="Suraj Adhikary — B.Tech CSE & Data Science student. Advanced portfolio with 3D effects, dark mode, dynamic content management.">
   <meta name="author" content="Suraj Adhikary">
-  <link rel="canonical" href="https://surajadhikary.me">
+  <link rel="canonical" href="https://surajadhikary.netlify.app/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Suraj Adhikary — Advanced Data Analyst Portfolio">
-  <meta property="og:description" content="Dynamic portfolio with 3D effects, dark mode, and admin dashboard.">
-  <meta property="og:url" content="https://surajadhikary.me">
-  <meta property="og:image" content="https://surajadhikary.me/assets/suraj-profile.jpg">
+  <meta property="og:description" content="Proof-backed Data Analytics portfolio with interactive project cards, dark mode, skills, and downloadable study notes.">
+  <meta property="og:url" content="https://surajadhikary.netlify.app/">
+  <meta property="og:image" content="https://surajadhikary.netlify.app/assets/suraj-profile.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Suraj Adhikary — Data Analyst Portfolio">
-  <meta name="twitter:description" content="Advanced portfolio with 3D animations.">
+  <meta name="twitter:description" content="B.Tech CSE & Data Science student building a proof-backed Data Analytics portfolio.">
   <link rel="icon"
     href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23FFD93D'/><text x='50' y='68' font-size='50' font-weight='bold' text-anchor='middle' font-family='Arial'>SA</text></svg>">
   <link
@@ -29,11 +29,11 @@
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Suraj Adhikary",
-  "url": "https://surajadhikary.me",
+  "url": "https://surajadhikary.netlify.app/",
   "email": "mailto:surajadhikary880@gmail.com",
   "telephone": "+919348676697",
   "jobTitle": "Aspiring Data Analyst",
-  "image": "https://surajadhikary.me/assets/suraj-profile.jpg",
+  "image": "https://surajadhikary.netlify.app/assets/suraj-profile.jpg",
   "sameAs": [
     "https://github.com/codewithsuraj33-sketch",
     "https://linkedin.com/in/suraj-adhikary-b09230396",
@@ -76,6 +76,7 @@
     </div>
     <div class="globe-shadow" id="globeShadow"></div>
   </div>
+  <button type="button" class="loader-skip" id="loaderSkip" aria-label="Skip intro animation">Skip →</button>
 </div>
 
   <header class="nav-wrap">
@@ -112,18 +113,20 @@
         <p class="hero-sub">B.Tech CSE & Data Science student building a public, proof-backed analytics portfolio.</p>
         <div class="hero-btns">
           <a href="#projects" class="btn btn-pink">View Projects →</a>
-          <a href="assets/Suraj_Adhikary_Resume.pdf" class="btn btn-outline" id="resumeBtn"
+          <a href="assets/suraj-adhikary-resume.pdf" class="btn btn-outline" id="resumeBtn"
             download="Suraj_Adhikary_Resume.pdf">Download Resume</a>
         </div>
       </div>
       <div class="hero-visual reveal">
         <div class="profile-frame" id="profileFrame">
-          <img src="assets/suraj-profile.jpg" alt="Suraj Adhikary profile photo" id="profileImg">
+          <img src="assets/suraj-profile.jpg" alt="Suraj Adhikary profile photo" id="profileImg" width="270" height="340" fetchpriority="high">
           <div class="profile-fallback" id="profileFallback" aria-hidden="true">SA</div>
         </div>
-        <div class="floating-object float-1">📈 Excel</div>
-        <div class="floating-object float-2">🐍 Python</div>
-        <div class="floating-object float-3">⚡ Power BI</div>
+        <div class="hero-badges">
+          <div class="floating-object float-1">📈 Excel</div>
+          <div class="floating-object float-2">🐍 Python</div>
+          <div class="floating-object float-3">⚡ Power BI</div>
+        </div>
       </div>
     </section>
 
@@ -209,13 +212,13 @@
           <div class="result-card reveal">
             <div class="result-semester">Class XII (CHSE)</div>
             <div class="result-detail"><span>Percentage:</span><strong>82%</strong></div>
-            <a href="assets/certificates/12thcertificate.pdf" target="_blank" rel="noopener" class="result-download">📥
+            <a href="assets/certificates/12th-certificate.pdf" target="_blank" rel="noopener" class="result-download">📥
               View Marksheet</a>
           </div>
           <div class="result-card reveal">
             <div class="result-semester">Class X (BSE)</div>
             <div class="result-detail"><span>Percentage:</span><strong>82%</strong></div>
-            <a href="assets/certificates/10thCertificate.pdf" target="_blank" rel="noopener" class="result-download">📥
+            <a href="assets/certificates/10th-certificate.pdf" target="_blank" rel="noopener" class="result-download">📥
               View Marksheet</a>
           </div>
         </div>

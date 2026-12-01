@@ -85,12 +85,12 @@ An expressive, responsive portfolio for **Suraj Adhikary** — an aspiring data 
 
 <br />
 
-<a href="assets/preview/mobile.png"><img src="assets/preview/mobile.jpg" width="280" alt="Mobile portfolio preview" /></a><br />
+<a href="assets/preview/mobile.jpg"><img src="assets/preview/mobile.jpg" width="280" alt="Mobile portfolio preview" /></a><br />
 <strong>05 — MOBILE RESPONSIVE</strong>
 
 </div>
 
-> **Screenshot note:** this gallery expects these five files in `assets/preview/`: `home.png`, `about.png`, `skill.png`, `project.png`, and `mobile.png`. Keep those names when replacing the previews.
+> **Screenshot note:** this gallery uses the five JPG screenshots in `assets/preview/`: `home.jpg`, `about.jpg`, `skill.jpg`, `project.jpg`, and `mobile.jpg`. Keep those exact lowercase names when replacing the previews.
 
 ## ◼ WHAT'S INSIDE
 
@@ -180,13 +180,13 @@ suraj-portfolio/
 │   │   └── excel_project/                    # Analytics project screenshots
 │   ├── sem_result/                           # Academic result images
 │   ├── preview/                              # README screenshot gallery
-│   │   ├── home.png
-│   │   ├── about.png
-│   │   ├── skill.png
-│   │   ├── project.png
-│   │   └── mobile.png
+│   │   ├── home.jpg
+│   │   ├── about.jpg
+│   │   ├── skill.jpg
+│   │   ├── project.jpg
+│   │   └── mobile.jpg
 │   ├── suraj-profile.jpg
-│   └── Suraj_Adhikary_Resume.pdf
+│   └── suraj-adhikary-resume.pdf
 │
 ├── data/
 │   └── portfolio-data.json                   # Main portfolio content source

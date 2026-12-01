@@ -9,6 +9,21 @@ const state = {
   levelFullName: { 'Adv': 'Advanced', 'Int': 'Intermediate', 'Lrn': 'Learning' }
 };
 
+function escapeHTML(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function formatSafeBio(str) {
+  return escapeHTML(str)
+    .replace(/&lt;strong&gt;/gi, '<strong>')
+    .replace(/&lt;\/strong&gt;/gi, '</strong>');
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initPageLoader();
   initDarkMode();
@@ -44,17 +59,24 @@ function initNavigation() {
   const navMenu = document.getElementById('navMenu');
   if (!hamburger || !navMenu) return;
 
+  const closeMenu = () => {
+    navMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+  };
+
   hamburger.addEventListener('click', () => {
-    navMenu.classList.toggle('open');
-    hamburger.classList.toggle('open');
-    hamburger.setAttribute('aria-expanded', navMenu.classList.contains('open'));
+    const isOpen = navMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', isOpen);
+    hamburger.setAttribute('aria-expanded', String(isOpen));
   });
 
   document.querySelectorAll('.nav-link').forEach(link => {
-    link.addEventListener('click', () => {
-      navMenu.classList.remove('open');
-      hamburger.classList.remove('open');
-    });
+    link.addEventListener('click', closeMenu);
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && navMenu.classList.contains('open')) closeMenu();
   });
 
   let ticking = false;
@@ -164,18 +186,23 @@ function renderInternships() {
     return;
   }
 
-  container.innerHTML = internships.map(it => `
-    <div class="internship-card ${it.status || 'ongoing'} reveal">
+  container.innerHTML = internships.map(it => {
+    const rawStatus = it.status || 'ongoing';
+    const statusClass = escapeHTML(rawStatus.toLowerCase());
+    const statusText = escapeHTML(rawStatus.toUpperCase());
+    return `
+    <div class="internship-card ${statusClass} reveal">
       <div class="internship-content">
-        <div class="internship-company">${it.company || ''}</div>
-        <div class="internship-title">${it.title || ''}</div>
-        <div class="internship-duration">📅 ${it.duration || ''}</div>
-        <span class="internship-status ${it.status || 'ongoing'}">${(it.status || 'ongoing').toUpperCase()}</span>
-        <p class="internship-desc">${it.description || ''}</p>
-        ${it.offerLetterUrl ? `<a href="${it.offerLetterUrl}" target="_blank" rel="noopener" class="internship-download">📄 Offer Letter</a>` : ''}
-        ${it.certificateUrl ? `<a href="${it.certificateUrl}" target="_blank" rel="noopener" class="internship-download" style="margin-left:.5rem">📜 iCAT Selection Certificate</a>` : ''}
+        <div class="internship-company">${escapeHTML(it.company)}</div>
+        <div class="internship-title">${escapeHTML(it.title)}</div>
+        <div class="internship-duration">📅 ${escapeHTML(it.duration)}</div>
+        <span class="internship-status ${statusClass}">${statusText}</span>
+        <p class="internship-desc">${escapeHTML(it.description)}</p>
+        ${it.offerLetterUrl ? `<a href="${escapeHTML(it.offerLetterUrl)}" target="_blank" rel="noopener noreferrer" class="internship-download">📄 Offer Letter</a>` : ''}
+        ${it.certificateUrl ? `<a href="${escapeHTML(it.certificateUrl)}" target="_blank" rel="noopener noreferrer" class="internship-download" style="margin-left:.5rem">📜 iCAT Selection Certificate</a>` : ''}
       </div>
-    </div>`).join('');
+    </div>`;
+  }).join('');
 }
 
 /* ---------- SKILLS (level badges & dot rating) ---------- */
@@ -239,7 +266,7 @@ const skillStyles = [
       .map(item => item.trim())
       .filter(Boolean)
       .map(item => `
-        <span class="skill-chip">${item}</span>
+        <span class="skill-chip">${escapeHTML(item)}</span>
       `)
       .join('');
 
@@ -258,10 +285,10 @@ const skillStyles = [
           </div>
 
           <div class="skill-heading">
-            <h3>${s.name || ''}</h3>
+            <h3>${escapeHTML(s.name)}</h3>
 
-            <span class="skill-level lv-${levelClass}">
-              ${levelText}
+            <span class="skill-level lv-${escapeHTML(levelClass)}">
+              ${escapeHTML(levelText)}
             </span>
           </div>
 
@@ -299,29 +326,29 @@ function renderProjects() {
     <div class="flip-card reveal" tabindex="0" role="button" aria-label="Flip project card">
       <div class="flip-inner">
         <div class="flip-front bg-${colors[i % 6]}">
-          <span class="flip-emoji">${p.emoji || '📊'}</span>
-          <h3>${p.title || ''}</h3>
-          <span class="flip-tool">${p.tech?.[0] || 'Project'}</span>
+          <span class="flip-emoji">${escapeHTML(p.emoji || '📊')}</span>
+          <h3>${escapeHTML(p.title)}</h3>
+          <span class="flip-tool">${escapeHTML(p.tech?.[0] || 'Project')}</span>
           <span class="flip-hint">👆 Click to reveal</span>
         </div>
         <div class="flip-back">
           <div>
-            <h3>${p.title || ''}</h3>
-            <p>${p.description || ''}</p>
+            <h3>${escapeHTML(p.title)}</h3>
+            <p>${escapeHTML(p.description)}</p>
             <div class="project-chips">
-              ${(p.tech || []).map(t => `<span class="project-chip">${t}</span>`).join('')}
+              ${(p.tech || []).map(t => `<span class="project-chip">${escapeHTML(t)}</span>`).join('')}
             </div>
           </div>
-          <a href="${p.link || '#'}" target="_blank" rel="noopener" class="project-link-btn">View Project →</a>
+          <a href="${escapeHTML(p.link || '#')}" target="_blank" rel="noopener noreferrer" class="project-link-btn">View Project →</a>
         </div>
       </div>
     </div>`).join('') + `
-    <div class="project-more reveal" onclick="window.open('${driveLink}')">
+    <a href="${escapeHTML(driveLink)}" target="_blank" rel="noopener noreferrer" class="project-more reveal">
       <span class="flip-emoji">📂</span>
       <h3>Full Excel Portfolio</h3>
-      <p>All projects & dashboards</p>
-      <div class="btn btn-blue btn-sm">Open Drive Folder →</div>
-    </div>`;
+      <p>All projects &amp; dashboards</p>
+      <span class="btn btn-blue btn-sm">Open Drive Folder →</span>
+    </a>`;
 
   document.querySelectorAll('.flip-card').forEach(card => {
     card.addEventListener('click', (e) => {
@@ -354,14 +381,14 @@ function renderNotes() {
   }
 
   const categoryColors = {
-    'SQL': '#4D96FF',
+    'SQL': '#1D63DC',
     'Data Analytics': '#FFD93D',
     'Excel': '#6BCB77',
-    'Python': '#3776AB',
+    'Python': '#1D63DC',
     'Power BI': '#F2C811'
   };
 
-  const fallbackColors = ['#4D96FF', '#FFD93D', '#6BCB77', '#3776AB', '#F2C811'];
+  const fallbackColors = ['#1D63DC', '#FFD93D', '#6BCB77', '#E11D62', '#F2C811'];
 
   container.innerHTML = notes.map((note, i) => {
     const accentColor = categoryColors[note.category] || fallbackColors[i % fallbackColors.length];
@@ -370,19 +397,19 @@ function renderNotes() {
     const badgeTextColor = needsDarkText ? '#000' : '#fff';
 
     const buttonHTML = isAvailable
-      ? `<a href="${note.file}" target="_blank" rel="noopener" class="note-btn note-btn-available">📖 Read Notes →</a>`
+      ? `<a href="${escapeHTML(note.file)}" target="_blank" rel="noopener noreferrer" class="note-btn note-btn-available" style="background:${accentColor};color:${badgeTextColor}">📖 Read Notes →</a>`
       : `<span class="note-btn note-btn-soon" aria-disabled="true">Coming Soon</span>`;
 
     return `
       <article class="note-card reveal" style="--note-accent:${accentColor}">
         <div class="note-accent-strip" style="background:${accentColor}"></div>
-        <div class="note-icon">${note.icon || '📄'}</div>
-        <h3 class="note-title">${note.title || ''}</h3>
-        <span class="note-category" style="background:${accentColor};color:${badgeTextColor}">${note.category || ''}</span>
-        <p class="note-desc">${note.description || ''}</p>
+        <div class="note-icon">${escapeHTML(note.icon || '📄')}</div>
+        <h3 class="note-title">${escapeHTML(note.title)}</h3>
+        <span class="note-category" style="background:${accentColor};color:${badgeTextColor}">${escapeHTML(note.category)}</span>
+        <p class="note-desc">${escapeHTML(note.description)}</p>
         <div class="note-meta">
-          ${note.pages > 0 ? `<span class="note-pages">📄 ${note.pages} Pages</span>` : ''}
-          <span class="note-status ${isAvailable ? 'status-available' : 'status-soon'}">${note.status || ''}</span>
+          ${note.pages > 0 ? `<span class="note-pages">📄 ${Number(note.pages)} Pages</span>` : ''}
+          <span class="note-status ${isAvailable ? 'status-available' : 'status-soon'}">${escapeHTML(note.status)}</span>
         </div>
         ${buttonHTML}
       </article>`;
@@ -400,8 +427,8 @@ function renderAchievements() {
     certPanel.innerHTML = certs.length > 0
       ? certs.map(c => `
           <li style="display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;">
-            <span>✅ ${c.name} <small style="opacity:.7;">(${c.issuer} · ${c.date})</small></span>
-            <a href="${c.file}" target="_blank" rel="noopener" class="result-download" style="margin:0;flex-shrink:0;">📥 View</a>
+            <span>✅ ${escapeHTML(c.name)} <small style="opacity:.7;">(${escapeHTML(c.issuer)} · ${escapeHTML(c.date)})</small></span>
+            <a href="${escapeHTML(c.file)}" target="_blank" rel="noopener noreferrer" class="result-download" style="margin:0;flex-shrink:0;">📥 View</a>
           </li>`).join('')
       : '<li>No certifications yet.</li>';
   }
@@ -410,7 +437,7 @@ function renderAchievements() {
   if (achPanel) {
     const achs = state.portfolioData?.achievements || [];
     achPanel.innerHTML = achs.length > 0
-      ? achs.map(a => `<li>🏆 ${a}</li>`).join('')
+      ? achs.map(a => `<li>🏆 ${escapeHTML(a)}</li>`).join('')
       : '<li>No achievements yet.</li>';
   }
 }
@@ -429,9 +456,9 @@ function renderResults() {
 
   container.innerHTML = results.map(r => `
     <div class="result-card reveal">
-      <div class="result-semester">${r.name}</div>
-      <div class="result-detail"><span>SGPA:</span><strong>${r.gpa}</strong></div>
-      <a href="${r.file}" target="_blank" rel="noopener" class="result-download">📥 View Transcript</a>
+      <div class="result-semester">${escapeHTML(r.name)}</div>
+      <div class="result-detail"><span>SGPA:</span><strong>${escapeHTML(r.gpa)}</strong></div>
+      <a href="${escapeHTML(r.file)}" target="_blank" rel="noopener noreferrer" class="result-download">📥 View Transcript</a>
     </div>`).join('');
 }
 
@@ -446,7 +473,7 @@ function renderAboutBio() {
       bioCard.innerHTML = '<p>Biography not available.</p>';
     } else {
       const paragraphs = fullBio.split('\n').filter(line => line.trim());
-      bioCard.innerHTML = paragraphs.map(line => `<p>${line.trim()}</p>`).join('');
+      bioCard.innerHTML = paragraphs.map(line => `<p>${formatSafeBio(line.trim())}</p>`).join('');
     }
   }
 
@@ -454,10 +481,10 @@ function renderAboutBio() {
   const bioFacts = document.getElementById('bioFacts');
   if (bioFacts) {
     bioFacts.innerHTML = `
-      <div class="fact"><span class="fact-key">🎓 College</span><span>${p.college || 'BEC, Khordha, Odisha'}</span></div>
-      <div class="fact"><span class="fact-key">📍 Location</span><span>${p.location || 'Bhubaneswar, Odisha'}</span></div>
-      <div class="fact"><span class="fact-key">🏠 Home</span><span>${p.hometown || 'Malkangiri, Odisha'}</span></div>
-      <div class="fact"><span class="fact-key">📊 Result</span><span>Class XII: ${p.classXII || '82%'}</span></div>
+      <div class="fact"><span class="fact-key">🎓 College</span><span>${escapeHTML(p.college || 'BEC, Khordha, Odisha')}</span></div>
+      <div class="fact"><span class="fact-key">📍 Location</span><span>${escapeHTML(p.location || 'Bhubaneswar, Odisha')}</span></div>
+      <div class="fact"><span class="fact-key">🏠 Home</span><span>${escapeHTML(p.hometown || 'Malkangiri, Odisha')}</span></div>
+      <div class="fact"><span class="fact-key">📊 Result</span><span>Class X: ${escapeHTML(p.classX || '82%')} · Class XII: ${escapeHTML(p.classXII || '82%')}</span></div>
       <div class="fact"><span class="fact-key">🗣️ Languages</span><span>English · Hindi · Odia · Bengali</span></div>
     `;
   }
@@ -581,16 +608,30 @@ function initPageLoader() {
   const loader = document.getElementById('pageLoader');
   const canvas = document.getElementById('loaderCanvas');
   const globeWrap = document.getElementById('globeWrap');
+  const skipBtn = document.getElementById('loaderSkip');
   if (!loader || !canvas) return;
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let alreadySeen = false;
+  try {
+    alreadySeen = sessionStorage.getItem('portfolio_loader_seen') === '1';
+    sessionStorage.setItem('portfolio_loader_seen', '1');
+  } catch (_) {}
+
+  if (alreadySeen || prefersReduced) {
+    loader.remove();
+    return;
+  }
 
   const ctx = canvas.getContext('2d');
   let width = (canvas.width = window.innerWidth);
   let height = (canvas.height = window.innerHeight);
 
-  window.addEventListener('resize', () => {
+  const onResize = () => {
     width = canvas.width = window.innerWidth;
     height = canvas.height = window.innerHeight;
-  });
+  };
+  window.addEventListener('resize', onResize);
 
   // Physics Fireball Meteor state
   const targetX = width / 2;
@@ -599,23 +640,25 @@ function initPageLoader() {
   let meteor = {
     x: targetX,
     y: -90,
-    vy: 3,
-    ay: 0.5,
+    vy: 5,
+    ay: 0.85,
     radius: 22,
     active: false,
     alive: true
   };
 
-  // Start meteor drop after 1.8s so user can admire the 3D rotating globe first
-  setTimeout(() => {
+  // Brief globe intro before meteor impact (~550ms)
+  const dropTimer = setTimeout(() => {
     meteor.active = true;
-  }, 1800);
+  }, 550);
 
   // Particles pools
   const fireParticles = [];
   const blastEmbers = [];
   const shockwaves = [];
   let animId = null;
+  let settleTimer = null;
+  let cleanupTimer = null;
   let isExploded = false;
   let isFinished = false;
 
@@ -644,12 +687,12 @@ function initPageLoader() {
     if (globeWrap) globeWrap.classList.add('shattered');
 
     // 1. Shockwaves
-    shockwaves.push({ r: 15, maxR: Math.max(width, height) * 0.75, dr: 20, alpha: 1.0, color: '#FFD93D' });
-    shockwaves.push({ r: 10, maxR: Math.max(width, height) * 0.55, dr: 16, alpha: 0.85, color: '#FF6B9D' });
-    shockwaves.push({ r: 5, maxR: Math.max(width, height) * 0.4, dr: 12, alpha: 0.7, color: '#4D96FF' });
+    shockwaves.push({ r: 15, maxR: Math.max(width, height) * 0.75, dr: 24, alpha: 1.0, color: '#FFD93D' });
+    shockwaves.push({ r: 10, maxR: Math.max(width, height) * 0.55, dr: 18, alpha: 0.85, color: '#E11D62' });
+    shockwaves.push({ r: 5, maxR: Math.max(width, height) * 0.4, dr: 14, alpha: 0.7, color: '#1D63DC' });
 
-    // 2. Blast Embers (150+ glowing sparks)
-    for (let i = 0; i < 150; i++) {
+    // 2. Blast Embers (120 glowing sparks)
+    for (let i = 0; i < 120; i++) {
       const angle = Math.random() * Math.PI * 2;
       const speed = 4 + Math.random() * 18;
       blastEmbers.push({
@@ -659,28 +702,39 @@ function initPageLoader() {
         vy: Math.sin(angle) * speed,
         size: 5 + Math.random() * 9,
         life: 1.0,
-        decay: 0.012 + Math.random() * 0.018,
+        decay: 0.015 + Math.random() * 0.02,
         gravity: 0.25,
         drag: 0.96,
-        color: ['#ffffff', '#FFD93D', '#FF9F45', '#FF5252', '#FF6B9D', '#6BCB77', '#4D96FF'][Math.floor(Math.random() * 7)]
+        color: ['#ffffff', '#FFD93D', '#FF9F45', '#FF5252', '#E11D62', '#6BCB77', '#1D63DC'][Math.floor(Math.random() * 7)]
       });
     }
 
     // 3. Smooth exit transition after blast settles
-    setTimeout(() => {
+    settleTimer = setTimeout(() => {
       finishLoader();
-    }, 700);
+    }, 450);
   }
 
   function finishLoader() {
     if (isFinished) return;
     isFinished = true;
+    clearTimeout(dropTimer);
+    clearTimeout(settleTimer);
+    window.removeEventListener('resize', onResize);
     loader.classList.add('vanish');
-    setTimeout(() => {
+    cleanupTimer = setTimeout(() => {
       cancelAnimationFrame(animId);
       if (loader && loader.parentNode) loader.remove();
-    }, 650);
+    }, 380);
   }
+
+  if (skipBtn) skipBtn.addEventListener('click', finishLoader);
+  loader.addEventListener('click', (e) => {
+    if (e.target === loader || e.target === globeWrap) finishLoader();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !isFinished) finishLoader();
+  }, { once: true });
 
   // Main 60fps Physics Render Loop
   function loop() {
@@ -817,11 +871,11 @@ function initPageLoader() {
   // Safety fallback
   setTimeout(() => {
     finishLoader();
-  }, 4200);
+  }, 2400);
 }
 /* ---------- PARTICLES ---------- */
 function initParticles() {
-  if (window.innerWidth < 900) return;
+  if (window.innerWidth < 900 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   const canvas = document.createElement('canvas');
   canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:.35';
@@ -831,7 +885,7 @@ function initParticles() {
   canvas.width = innerWidth;
   canvas.height = innerHeight;
 
-  const colors = ['#FFD93D', '#FF6B9D', '#4D96FF', '#6BCB77'];
+  const colors = ['#FFD93D', '#E11D62', '#1D63DC', '#6BCB77'];
   const particles = Array.from({ length: 35 }, () => ({
     x: Math.random() * canvas.width,
     y: Math.random() * canvas.height,
@@ -851,7 +905,12 @@ function initParticles() {
     }, 200);
   });
 
+  let particleRaf = null;
   function loop() {
+    if (document.hidden) {
+      particleRaf = null;
+      return;
+    }
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     particles.forEach(p => {
       p.x += p.sx;
@@ -865,15 +924,19 @@ function initParticles() {
       ctx.fill();
     });
     ctx.globalAlpha = 1;
-    requestAnimationFrame(loop);
+    particleRaf = requestAnimationFrame(loop);
   }
-  loop();
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && !particleRaf) particleRaf = requestAnimationFrame(loop);
+  });
+  particleRaf = requestAnimationFrame(loop);
 }
 
 /* ---------- CONFETTI (declared ONCE) ---------- */
 let confettiCanvas = null;
 let confettiCtx = null;
 let confettiParticles = [];
+let confettiRafId = null;
 
 function initConfettiCanvas() {
   confettiCanvas = document.createElement('canvas');
@@ -892,14 +955,13 @@ function initConfettiCanvas() {
       confettiCanvas.height = innerHeight;
     }, 200);
   });
-
-  confettiLoop();
 }
 
 function confettiBurst(x, y) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (!confettiCanvas) initConfettiCanvas();
 
-  const colors = ['#FFD93D', '#FF6B9D', '#4D96FF', '#6BCB77', '#FF9F45'];
+  const colors = ['#FFD93D', '#E11D62', '#1D63DC', '#6BCB77', '#FF9F45'];
   for (let i = 0; i < 18; i++) {
     const angle = (Math.PI * 2 * i) / 18;
     const velocity = 3.5 + Math.random() * 4;
@@ -913,6 +975,9 @@ function confettiBurst(x, y) {
       gravity: 0.12,
       friction: 0.98
     });
+  }
+  if (!confettiRafId) {
+    confettiRafId = requestAnimationFrame(confettiLoop);
   }
 }
 
@@ -932,7 +997,11 @@ function confettiLoop() {
   });
 
   confettiCtx.globalAlpha = 1;
-  requestAnimationFrame(confettiLoop);
+  if (confettiParticles.length > 0) {
+    confettiRafId = requestAnimationFrame(confettiLoop);
+  } else {
+    confettiRafId = null;
+  }
 }
 
 /* ---------- YEAR ---------- */

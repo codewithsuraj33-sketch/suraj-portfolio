@@ -13,9 +13,10 @@
     "college": "Bhubaneswar Engineering College (BEC), Khordha",
     "degree": "B.Tech CSE & Data Science (2025-2029)",
     "cgpa": 8.14,
+    "classX": "82%",
     "classXII": "82% — Odisha Board",
     "profileImage": "assets/suraj-profile.jpg",
-    "resumeFile": "assets/Suraj_Adhikary_Resume.pdf",
+    "resumeFile": "assets/suraj-adhikary-resume.pdf",
     "currentlyLearning": "Pandas & Power BI",
     "footerTagline": "Built with ❤️, data & late-night coffee ☕",
     "heroTypingTexts": [
@@ -164,21 +165,21 @@
       "name": "AI Tools Workshop Certificate",
       "issuer": "B10X",
       "date": "2026",
-      "file": "assets/certificates/AI Tools Workshop Certificate.pdf"
+      "file": "assets/certificates/ai-tools-workshop-certificate.pdf"
     },
     {
       "id": 3,
       "name": "Basic Computer Course",
       "issuer": "Board",
       "date": "2023",
-      "file": "assets/certificates/BasicComputerCourse.pdf"
+      "file": "assets/certificates/basic-computer-course.pdf"
     },
     {
       "id": 4,
       "name": "HTML Certificate",
       "issuer": "Online Platform",
       "date": "2024",
-      "file": "assets/certificates/HTML certificate.pdf"
+      "file": "assets/certificates/html-certificate.pdf"
     }
   ],
   "_comment_certifications": "=== ACHIEVEMENTS SECTION left panel — simple text list, no PDF attached ===",
@@ -217,8 +218,8 @@
       "duration": "July 2026 - October 2026 (3 Months)",
       "status": "Selected",
       "description": "Selected for Data Analytics Internship at iStudio through the competitive iCAT (Internship Common Aptitude Test). Internship duration: July–October 2026. Will work on real datasets, data cleaning, and business reporting.",
-      "offerLetterUrl": "/assets/internships/data_analytics_internship/internship_studio(1st)/intern_offer_letter.png",
-      "certificateUrl": "/assets/internships/data_analytics_internship/internship_studio(1st)/certificate_of_participant.png"
+      "offerLetterUrl": "assets/internships/data_analytics_internship/internship_studio(1st)/intern_offer_letter.png",
+      "certificateUrl": "assets/internships/data_analytics_internship/internship_studio(1st)/certificate_of_participant.png"
     }
   ],
   "_comment_social": "=== 'FOLLOW THE JOURNEY' SECTION — 4 social cards + Drive folder link for 'Full Excel Portfolio' card ===",
@@ -283,5 +284,5 @@
       "file": "assets/notes/python-learning-notes.pdf"
     }
   ],
-  "lastUpdated": "2025-01-01"
+  "lastUpdated": "2026-12-01"
 }
